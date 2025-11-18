@@ -1,0 +1,20 @@
+{
+  "name": "newman_parallel",
+  "version": "1.0.1",
+  "description": "A known limitation of the Postman Collection Runner is that it can only execute collection in a consecutive way.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "async": "^3.2.6",
+    "newman": "^5.3.2",
+    "path": "^0.12.7"
+  },
+  "directories": {
+    "doc": "docs"
+  }
+}
