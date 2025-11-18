@@ -1,0 +1,83 @@
+{
+	"info": {
+		"_postman_id": "adbab55d-74cc-4b5f-8625-f7036aa0c168",
+		"name": "パフォーマンステスト",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "36434814"
+	},
+	"item": [
+		{
+			"name": "プレゼンス変更",
+			"request": {
+				"method": "PUT",
+                "header": [
+                {
+                    "key": "Authorization",
+                    "value": "Bearer {{access_token}}",
+                    "type": "text"
+                }
+                ],
+				"body": {
+					"mode": "raw",
+					"raw": "[\r\n  {\r\n    \"id\": \"{{id}}\",\r\n    \"source\": \"PURECLOUD\",\r\n    \"primary\": true,\r\n    \"presenceDefinition\": { \"id\": \"5e5c5c66-ea97-4e7f-ac41-6424784829f2\" }\r\n  }\r\n]",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://api.mypurecloud.jp/api/v2/users/presences/bulk",
+					"protocol": "https",
+					"host": [
+						"api",
+						"mypurecloud",
+						"jp"
+					],
+					"path": [
+						"api",
+						"v2",
+						"users",
+						"presences",
+						"bulk"
+					]
+				}
+			},
+			"response": []
+		}
+	],
+	"auth": {
+		"type": "oauth2",
+		"oauth2": [
+			{
+				"key": "addTokenTo",
+				"value": "header",
+				"type": "string"
+			}
+		]
+	},
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	]
+}
